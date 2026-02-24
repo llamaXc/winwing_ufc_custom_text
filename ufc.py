@@ -32,10 +32,10 @@ class UFCSimAppProHelper:
 
         # Populate 5 empty window options
         for i in range(1, 6):
-            cued_windows[f"SimAppProUFCCuedOptionBase{i}"] = ""
+            cued_windows[f"{SimAppProUFCCuedOptionBase}{i}"] = ""
 
         for window_position in selected_windows:
-            key_cued_window = f"SimAppProUFCCuedOptionBase{window_position}"
+            key_cued_window = f"{SimAppProUFCCuedOptionBase}{window_position}"
             cued_windows[key_cued_window] = ":"
 
         # Loop over windows and generate compatible SimApp Pro transmission
